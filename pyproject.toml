@@ -1,7 +1,7 @@
 [project]
 name = "music_style_selector"
 description = "A ComfyUI custom node that lets you pick a music style from a long, categorized list in a dropdown. The selected style is output as a ready-to-use text line, including relevant style details, for example to feed a music prompt, an LLM prompt enhancer or a music generation model."
-version = "1.0.0"
+version = "1.0.1"
 license = {file = "LICENSE"}
 dependencies = []
 
